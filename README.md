@@ -7,7 +7,7 @@ If you want to dive into the code or chat about the results, feel free to contac
 ---
 
 # Academic Projects
-1. [Computational Complexity of Rationality: A General Equilibrium Approach](#2-testing-price-flow-feedback-loops-an-empirical-application-of-ponzi-funds-to-nvidia--the-smh-etf)
+1. [Computational Complexity of Rationality: A General Equilibrium Approach](https://github.com/CloeLegrand/ACADEMIC-PROJECTS/blob/e978b06e1417717d4b8fd39afa79b887da51fbfb/Computational%20Complexity%20of%20Rationality.pdf)
 2. [Testing Price-Flow Feedback Loops: An Empirical Application of 'Ponzi Funds' to NVIDIA & the SMH ETF](#2-testing-price-flow-feedback-loops-an-empirical-application-of-ponzi-funds-to-nvidia--the-smh-etf)
 3. [The Decline of Minimum Volatility vs. the Rise of Momentum: Smart Beta & Liquidity Cycles (2019–2025)](#3-the-decline-of-minimum-volatility-vs-the-rise-of-momentum-smart-beta--liquidity-cycles-20192025)
 
