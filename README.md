@@ -7,9 +7,9 @@ If you want to dive into the code or chat about the results, feel free to contac
 ---
 
 # Academic Projects
-1. [Computational Complexity of Rationality: A General Equilibrium Approach](https://github.com/CloeLegrand/ACADEMIC-PROJECTS/blob/e978b06e1417717d4b8fd39afa79b887da51fbfb/Computational%20Complexity%20of%20Rationality.pdf)
-2. [Testing Price-Flow Feedback Loops: An Empirical Application of 'Ponzi Funds' to NVIDIA & the SMH ETF](https://github.com/CloeLegrand/ACADEMIC-PROJECTS/blob/2ec7e3d9322a88596d56dbded8485f55274a8dd0/Ponzi_Funds.ipynb)
-3. [The Decline of Minimum Volatility vs. the Rise of Momentum: Smart Beta & Liquidity Cycles (2019–2025)](#3-the-decline-of-minimum-volatility-vs-the-rise-of-momentum-smart-beta--liquidity-cycles-20192025)
+1. [Computational Complexity of Rationality: A General Equilibrium Approach](https://github.com/CloeLegrand/ACADEMIC-PROJECTS/blob/main/Computational%20Complexity%20of%20Rationality.pdf)
+2. [Testing Price-Flow Feedback Loops: An Empirical Application of 'Ponzi Funds' to NVIDIA & the SMH ETF](https://github.com/CloeLegrand/ACADEMIC-PROJECTS/blob/main/Ponzi_Funds.ipynb)
+3. [The Decline of Minimum Volatility vs. the Rise of Momentum: Smart Beta & Liquidity Cycles (2019–2025)](https://github.com/CloeLegrand/ACADEMIC-PROJECTS/blob/main/The%20Decline%20of%20Minimum%20Volatility%20vs.%20the%20Rise%20of%20Momentum.pdf)
 
 ---
 ## 1. Computational Complexity of Rationality: A General Equilibrium Approach
