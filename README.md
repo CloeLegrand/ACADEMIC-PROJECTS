@@ -66,5 +66,5 @@ Using the top 50 global market caps, we estimated 1Y/5Y rolling betas stabilized
    - *BAB Factor:* A market-neutral, leveraged long (low-beta) / deleveraged short (high-beta) arbitrage strategy explicitly targeting the systematic beta anomaly.
 
 Low-volatility is not an unconditional anomaly; its premium is dynamically conditioned by macro liquidity and funding constraints. 
-Moreover, while beta compression occurs during market stress, high operational turnover (~11.25% monthly) and execution costs during 
+Moreover, while beta compression occurs during market stress, high operational turnover and execution costs during 
 turning points severely erode the real-world performance of unconstrained BAB arbitrage.
