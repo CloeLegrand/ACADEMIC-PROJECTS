@@ -14,6 +14,7 @@ If you want to dive into the code or chat about the results, feel free to contac
 ---
 ## 1. Computational Complexity of Rationality: A General Equilibrium Approach
 * Undergraduate Research Project - *General Equilibrium Theory* (ITAM, Fall 2024)
+
 In this open-topic project, with Patricio Arias, we decided to connect economic theory with theoretical computer science.
 We took a deep dive into a paper by **Cherchye et al. (2011)**, which proposes a Mixed-Integer Programming (MIP) formulation to test whether real-world consumer behavior is truly "rational" (i.e., whether choices can be backed up by utility maximization).
 Our main contribution was writing a formal mathematical proof showing that their verification algorithm runs in polynomial time.
@@ -27,11 +28,14 @@ Can an ETF inflate its own underlying stocks just by attracting hype? That’s t
 which then mechanically buy more shares and push prices even higher.
 I wanted to see if this self-fulfilling loop was actually happening in the middle of the recent AI hype. 
 I pulled high-frequency market data for **NVIDIA (NVDA)** and the semiconductor ETF **VanEck (SMH)** (2022–2025). 
-After cleaning the series and running bubble diagnostics (SADF tests), I estimated a $VAR(4)$ model, tested Granger causality, and looked at impulse-response dynamics.
+After cleaning the series and running bubble diagnostics (SADF tests), I estimated a $VAR(4)$ model, tested Granger causality, and looked at impulse-response dynamics.  
 
-**Project Conclusive Thaught:** Investors definitely chase performance (when NVIDIA surges, money floods into SMH a few days later). 
+
+**Project Conclusive Thaught:** Investors definitely chase performance (when NVIDIA surges, money floods into SMH a few days later).
 However, the reverse wasn't true in the long run: there was no feedback loop pumping NVIDIA back up. 
 The AI rally was mostly driven by big news and tech events, rather than a self-sustaining Ponzi loop.
+
+Note on implementation: In accordance with the academic assignment constraints, the project was delivered as an R-powered Google Colab / Jupyter notebook rather than a standalone R package/script.
 
 ---
 
