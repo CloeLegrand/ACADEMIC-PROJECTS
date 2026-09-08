@@ -7,39 +7,13 @@ If you want to dive into the code or chat about the results, feel free to contac
 ---
 
 # Academic Projects
-1. [Computational Complexity of Rationality: A General Equilibrium Approach](https://github.com/CloeLegrand/ACADEMIC-PROJECTS/blob/main/Computational%20Complexity%20of%20Rationality.pdf)
+1. [The Decline of Minimum Volatility vs. the Rise of Momentum: Smart Beta & Liquidity Cycles (2019–2025)](https://github.com/CloeLegrand/ACADEMIC-PROJECTS/blob/main/The%20Decline%20of%20Minimum%20Volatility%20vs.%20the%20Rise%20of%20Momentum.pdf)
 2. [Testing Price-Flow Feedback Loops: An Empirical Application of 'Ponzi Funds' to NVIDIA & the SMH ETF](https://github.com/CloeLegrand/ACADEMIC-PROJECTS/blob/main/Ponzi_Funds.ipynb)
-3. [The Decline of Minimum Volatility vs. the Rise of Momentum: Smart Beta & Liquidity Cycles (2019–2025)](https://github.com/CloeLegrand/ACADEMIC-PROJECTS/blob/main/The%20Decline%20of%20Minimum%20Volatility%20vs.%20the%20Rise%20of%20Momentum.pdf)
-
----
-## 1. Computational Complexity of Rationality: A General Equilibrium Approach
-* Undergraduate Research Project - *General Equilibrium Theory* (ITAM, Fall 2024)
-
-In this open-topic project, with Patricio Arias, we decided to connect economic theory with theoretical computer science.
-We took a deep dive into a paper by **Cherchye et al. (2011)**, which proposes a Mixed-Integer Programming (MIP) formulation to test whether real-world consumer behavior is truly "rational" (i.e., whether choices can be backed up by utility maximization).
-Our main contribution was writing a formal mathematical proof showing that their verification algorithm runs in polynomial time.
-In computer science terms, this proves that verifying rationality belongs to the $\mathcal{NP}$ class, helping complete the bigger picture of why general equilibrium testing is $\mathcal{NP}$-complete.
+3. [Computational Complexity of Rationality: A General Equilibrium Approach](https://github.com/CloeLegrand/ACADEMIC-PROJECTS/blob/main/Computational%20Complexity%20of%20Rationality.pdf)
 
 ---
 
-## 2. Testing Price-Flow Feedback Loops: An Empirical Application of 'Ponzi Funds' to NVIDIA & the SMH ETF
-
-Can an ETF inflate its own underlying stocks just by attracting hype? That’s the "Ponzi Fund" paradox: rising stock prices attract investor inflows into funds, 
-which then mechanically buy more shares and push prices even higher.
-I wanted to see if this self-fulfilling loop was actually happening in the middle of the recent AI hype. 
-I pulled high-frequency market data for **NVIDIA (NVDA)** and the semiconductor ETF **VanEck (SMH)** (2022–2025). 
-After cleaning the series and running bubble diagnostics (SADF tests), I estimated a $VAR(4)$ model, tested Granger causality, and looked at impulse-response dynamics.  
-
-
-**Project Takeaways:** Investors definitely chase performance (when NVIDIA surges, money floods into SMH a few days later).
-However, the reverse wasn't true in the long run: there was no feedback loop pumping NVIDIA back up. 
-The AI rally was mostly driven by big news and tech events, rather than a self-sustaining Ponzi loop.
-
-Note on implementation: In accordance with the academic assignment constraints, the project was delivered as an R-powered Google Colab / Jupyter notebook rather than a standalone R package/script.
-
----
-
-## 3. The Decline of Minimum Volatility vs. the Rise of Momentum: Smart Beta & Liquidity Cycles (2019–2025)
+## 1. The Decline of Minimum Volatility vs. the Rise of Momentum: Smart Beta & Liquidity Cycles (2019–2025)
 * Master's Thesis (*Mémoire M1*)
 
 Earlier that semester, Léa Colombani and I built a complete Python backtesting pipeline exploring Momentum and Minimum Volatility strategies. 
@@ -68,3 +42,29 @@ Using the top 50 global market caps, we estimated 1Y/5Y rolling betas stabilized
 Low-volatility is not an unconditional anomaly; its premium is dynamically conditioned by macro liquidity and funding constraints. 
 Moreover, while beta compression occurs during market stress, high operational turnover and execution costs during 
 turning points severely erode the real-world performance of unconstrained BAB arbitrage.
+---
+
+## 2. Testing Price-Flow Feedback Loops: An Empirical Application of 'Ponzi Funds' to NVIDIA & the SMH ETF
+
+Can an ETF inflate its own underlying stocks just by attracting hype? That’s the "Ponzi Fund" paradox: rising stock prices attract investor inflows into funds, 
+which then mechanically buy more shares and push prices even higher.
+I wanted to see if this self-fulfilling loop was actually happening in the middle of the recent AI hype. 
+I pulled high-frequency market data for **NVIDIA (NVDA)** and the semiconductor ETF **VanEck (SMH)** (2022–2025). 
+After cleaning the series and running bubble diagnostics (SADF tests), I estimated a $VAR(4)$ model, tested Granger causality, and looked at impulse-response dynamics.  
+
+
+**Project Takeaways:** Investors definitely chase performance (when NVIDIA surges, money floods into SMH a few days later).
+However, the reverse wasn't true in the long run: there was no feedback loop pumping NVIDIA back up. 
+The AI rally was mostly driven by big news and tech events, rather than a self-sustaining Ponzi loop.
+
+Note on implementation: In accordance with the academic assignment constraints, the project was delivered as an R-powered Google Colab / Jupyter notebook rather than a standalone R package/script.
+
+---
+## 3. Computational Complexity of Rationality: A General Equilibrium Approach
+* Undergraduate Research Project - *General Equilibrium Theory* (ITAM, Fall 2024)
+
+In this open-topic project, with Patricio Arias, we decided to connect economic theory with theoretical computer science.
+We took a deep dive into a paper by **Cherchye et al. (2011)**, which proposes a Mixed-Integer Programming (MIP) formulation to test whether real-world consumer behavior is truly "rational" (i.e., whether choices can be backed up by utility maximization).
+Our main contribution was writing a formal mathematical proof showing that their verification algorithm runs in polynomial time.
+In computer science terms, this proves that verifying rationality belongs to the $\mathcal{NP}$ class, helping complete the bigger picture of why general equilibrium testing is $\mathcal{NP}$-complete.
+
