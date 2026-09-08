@@ -31,7 +31,7 @@ I pulled high-frequency market data for **NVIDIA (NVDA)** and the semiconductor 
 After cleaning the series and running bubble diagnostics (SADF tests), I estimated a $VAR(4)$ model, tested Granger causality, and looked at impulse-response dynamics.  
 
 
-**Project Conclusive Thaught:** Investors definitely chase performance (when NVIDIA surges, money floods into SMH a few days later).
+**Project Takeaways:** Investors definitely chase performance (when NVIDIA surges, money floods into SMH a few days later).
 However, the reverse wasn't true in the long run: there was no feedback loop pumping NVIDIA back up. 
 The AI rally was mostly driven by big news and tech events, rather than a self-sustaining Ponzi loop.
 
