@@ -1,70 +1,66 @@
-Welcome to my academic projects repository. 
-Here you’ll find extracts from projects I worked on during my studies in Economics and Quantitative Finance. 
+# Academic Projects – Cloé Legrand
 
-Full replication packages (including code scripts, econometric routines, and cleaned datasets) are available upon request. 
-If you want to dive into the code or chat about the results, feel free to contact me via email: **[cloe.zoe.legrand@gmail.com](mailto:cloe.zoe.legrand@gmail.com)**.
+Welcome to my academic projects repository. Here you'll find extracts from projects I worked on during my studies in Economics and Quantitative Finance.
+
+Code scripts and econometric routines are available upon request. Some datasets come from licensed sources (Bloomberg, WRDS), so I can't share them. If you want to dive into the code or chat about the results, feel free to contact me via email: cloe.zoe.legrand@gmail.com.
+
+## Projects
+
+1. **Pairs Trading with Partial Cointegration: Replication of Clegg & Krauss (2018)** (in progress)
+2. **Option Pricer: Binomial and Trinomial Trees** (Python, code coming soon)
+3. **The Decline of Minimum Volatility vs. the Rise of Momentum: Smart Beta & Liquidity Cycles (2019–2025)** (R, being revised)
+4. [Testing Price-Flow Feedback Loops: An Empirical Application of 'Ponzi Funds' to NVIDIA & the SMH ETF](Ponzi_Funds.ipynb) (R, notebook in French)
+5. **Article 9 Climate Fund: A Global Equity Portfolio under Climate Constraints** (Python)
+6. [Computational Complexity of Rationality: A General Equilibrium Approach](Computational%20Complexity%20of%20Rationality.pdf) (theory)
+
+---
+
+### 1. Pairs Trading with Partial Cointegration
+
+*Master 272, in progress*
+
+Replication of a statistical-arbitrage model that splits the spread between two stocks into a mean-reverting part and a random walk, using a state-space model and the Kalman filter.
+
+### 2. Option Pricer: Binomial and Trinomial Trees
+
+*Master 272, with Doryan Lochet, 2026*
+
+We built a Python pricer for European and American options, with discrete dividends, early exercise and Greeks, driven from Excel.
+
+With a Black-Scholes last step, the trinomial tree prices a European call to within €0.001 in 20 steps. Pruning makes it 4 to 5 times faster, and the backward build cuts peak memory from 80 MB to about 1 MB.
+
+### 3. The Decline of Minimum Volatility vs. the Rise of Momentum
+
+*Master's thesis (M1), with Léa Colombani, 2026*
+
+Since both of us work in asset management, we wanted to understand why MSCI World Momentum soared after 2019 while Minimum Volatility struggled to deliver its defensive edge.
+
+We analysed ETF holdings line by line across four macro regimes and found a "technology paradox". Technology went from 6% to 23% of the Minimum Volatility ETF, through mature software companies with stable cash flows. Momentum bought technology for another reason: past returns.
+
+We also replicated the Betting Against Beta factor (Frazzini & Pedersen, 2014) in R. This part is being revised.
+
+### 4. Testing Price-Flow Feedback Loops: NVIDIA & the SMH ETF
+
+*Financial econometrics, 2025*
+
+Can an ETF inflate its own underlying stocks just by attracting hype? Rising prices attract inflows, the fund buys more shares, and prices go up again. I wanted to see if this loop was at work during the AI rally.
+
+Using daily data from 2022 to 2025, I ran bubble diagnostics (SADF), a VAR(4), Granger causality tests and impulse responses.
+
+**Takeaway:** investors chase performance. When NVIDIA rises, money flows into SMH a few days later. I found no evidence of the reverse.
+
+### 5. Article 9 Climate Fund
+
+*Green finance, Master 272, with Tom Nguyen Ngoc and Steeve Cheng, 2026*
+
+An academic exercise on a fictional fund: 66 stocks, 83% fewer financed emissions than the MSCI World and a 4.3% tracking error. A stricter backtest showed no outperformance, so its case rests on climate impact.
+
+### 6. Computational Complexity of Rationality
+
+*General equilibrium theory, ITAM, autumn 2024, with Patricio Arias*
+
+We connected economic theory with computer science, starting from Cherchye, Demuynck and De Rock (2011), who test whether consumer choices are rational with a mixed-integer program. We prove that a proposed solution can be verified in polynomial time, which places the problem in the NP class.
 
 ---
 
-# Academic Projects
-1. [The Decline of Minimum Volatility vs. the Rise of Momentum: Smart Beta & Liquidity Cycles (2019–2025)](https://github.com/CloeLegrand/ACADEMIC-PROJECTS/blob/main/The%20Decline%20of%20Minimum%20Volatility%20vs.%20the%20Rise%20of%20Momentum.pdf)
-2. [Testing Price-Flow Feedback Loops: An Empirical Application of 'Ponzi Funds' to NVIDIA & the SMH ETF](https://github.com/CloeLegrand/ACADEMIC-PROJECTS/blob/main/Ponzi_Funds.ipynb)
-3. [Computational Complexity of Rationality: A General Equilibrium Approach](https://github.com/CloeLegrand/ACADEMIC-PROJECTS/blob/main/Computational%20Complexity%20of%20Rationality.pdf)
-
----
-
-## 1. The Decline of Minimum Volatility vs. the Rise of Momentum: Smart Beta & Liquidity Cycles (2019–2025)
-* Master's Thesis (*Mémoire M1*)
-
-Earlier that semester, Léa Colombani and I built a complete Python backtesting pipeline exploring Momentum and Minimum Volatility strategies. 
-However, the academic dataset we used stopped back in 2010. Since both of us work in Asset Management, 
-we knew from day-to-day market reality that the post-2010 era—and particularly the 2019–2025 cycle—told a completely different story: 
-**MSCI World Momentum** was soaring with the mega-cap tech and AI rally, while **MSCI World Minimum Volatility** was struggling to deliver its historical defensive edge.
-
-We decided to investigate what was really happening under the hood by bridging real-world index construction with asset pricing theory:
-
-1. **Passive Smart Beta & Empirical Decoupling:** We started from real market implementation, analyzing line-by-line ETF holdings from Bloomberg (Xtrackers: XDEB, XDEM, XDWD)
-across four macroeconomic regimes (post-COVID stimulus, aggressive rate hikes, non-bank leverage spikes, and trade tariff shocks).
-We tracked their rolling CAPM betas ($3M, 6M, 1Y$) and performed GICS level 2/3 sector breakdowns.
-This revealed a structural "technology paradox": while Momentum loaded into high-beta, hyper-growth names (like NVIDIA),
-the Min-Vol covariance optimizer heavily added mature, cash-generative software giants (like Microsoft)
-simply because their recurring revenue model decoupled them from traditional macroeconomic cyclicality.
-
-2. **From Index Strategies to Theoretical Arbitrage (BAB):** To examine if this anomaly stemmed from fundamental leverage and funding frictions,
-we moved beyond long-only passive indices and reconstructed the theoretical **Betting Against Beta (BAB)** factor from **Frazzini & Pedersen (2014)**.
-Using the top 50 global market caps, we estimated 1Y/5Y rolling betas stabilized via Vasicek shrinkage and built the self-financing, market-neutral (zero-beta) long/short portfolio.
-
-3. **Disentangling the Three Approaches:** In our research, we formally distinguish the underlying mechanics:
-   - *MSCI Minimum Volatility:* A constrained, long-only portfolio minimizing portfolio variance via a covariance matrix (Barra optimizer) to capture an idiosyncratic isolation premium.
-   - *MSCI Momentum:* A rule-based index sorting and weighting securities on past risk-adjusted price momentum to exploit trend persistence.
-   - *BAB Factor:* A market-neutral, leveraged long (low-beta) / deleveraged short (high-beta) arbitrage strategy explicitly targeting the systematic beta anomaly.
-
-Low-volatility is not an unconditional anomaly; its premium is dynamically conditioned by macro liquidity and funding constraints. 
-Moreover, while beta compression occurs during market stress, high operational turnover and execution costs during 
-turning points severely erode the real-world performance of unconstrained BAB arbitrage.
----
-
-## 2. Testing Price-Flow Feedback Loops: An Empirical Application of 'Ponzi Funds' to NVIDIA & the SMH ETF
-
-Can an ETF inflate its own underlying stocks just by attracting hype? That’s the "Ponzi Fund" paradox: rising stock prices attract investor inflows into funds, 
-which then mechanically buy more shares and push prices even higher.
-I wanted to see if this self-fulfilling loop was actually happening in the middle of the recent AI hype. 
-I pulled high-frequency market data for **NVIDIA (NVDA)** and the semiconductor ETF **VanEck (SMH)** (2022–2025). 
-After cleaning the series and running bubble diagnostics (SADF tests), I estimated a $VAR(4)$ model, tested Granger causality, and looked at impulse-response dynamics.  
-
-
-**Project Takeaways:** Investors definitely chase performance (when NVIDIA surges, money floods into SMH a few days later).
-However, the reverse wasn't true in the long run: there was no feedback loop pumping NVIDIA back up. 
-The AI rally was mostly driven by big news and tech events, rather than a self-sustaining Ponzi loop.
-
-Note on implementation: In accordance with the academic assignment constraints, the project was delivered as an R-powered Google Colab / Jupyter notebook rather than a standalone R package/script.
-
----
-## 3. Computational Complexity of Rationality: A General Equilibrium Approach
-* Undergraduate Research Project - *General Equilibrium Theory* (ITAM, Fall 2024)
-
-In this open-topic project, with Patricio Arias, we decided to connect economic theory with theoretical computer science.
-We took a deep dive into a paper by **Cherchye et al. (2011)**, which proposes a Mixed-Integer Programming (MIP) formulation to test whether real-world consumer behavior is truly "rational" (i.e., whether choices can be backed up by utility maximization).
-Our main contribution was writing a formal mathematical proof showing that their verification algorithm runs in polynomial time.
-In computer science terms, this proves that verifying rationality belongs to the $\mathcal{NP}$ class, helping complete the bigger picture of why general equilibrium testing is $\mathcal{NP}$-complete.
-
+**Contact:** cloe.zoe.legrand@gmail.com · [LinkedIn](https://www.linkedin.com/in/clo%C3%A9-legrand-6a239b227/)
