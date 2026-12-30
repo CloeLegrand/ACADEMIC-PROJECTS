@@ -23,7 +23,7 @@ Replication of a statistical-arbitrage model that splits the spread between two 
 
 ### 2. Option Pricer: Binomial and Trinomial Trees
 
-*Master 272, with Doryan Lochet, 2026*
+*Master 272, with [Doryan Lochet](https://www.linkedin.com/in/doryan-lochet/), 2026*
 
 We built a Python pricer for European and American options, with discrete dividends, early exercise and Greeks, driven from Excel.
 
@@ -31,7 +31,7 @@ With a Black-Scholes last step, the trinomial tree prices a European call to wit
 
 ### 3. The Decline of Minimum Volatility vs. the Rise of Momentum
 
-*Master's thesis (M1), with Léa Colombani, 2026*
+*Master's thesis (M1), with [Léa Colombani](https://www.linkedin.com/in/l%C3%A9a-colombani-45527a24a), 2026*
 
 Since both of us work in asset management, we wanted to understand why MSCI World Momentum soared after 2019 while Minimum Volatility struggled to deliver its defensive edge.
 
@@ -51,13 +51,13 @@ Using daily data from 2022 to 2025, I ran bubble diagnostics (SADF), a VAR(4), G
 
 ### 5. Article 9 Climate Fund
 
-*Green finance, Master 272, with Tom Nguyen Ngoc and Steeve Cheng, 2026*
+*Green finance, Master 272, with [Tom Nguyen Ngoc](https://www.linkedin.com/in/tom-nguyen-ngoc-27831025b/) and [Steeve Cheng](https://www.linkedin.com/in/steeve-cheng/), 2026*
 
 An academic exercise on a fictional fund: 66 stocks, 83% fewer financed emissions than the MSCI World and a 4.3% tracking error. A stricter backtest showed no outperformance, so its case rests on climate impact.
 
 ### 6. Computational Complexity of Rationality
 
-*General equilibrium theory, ITAM, autumn 2024, with Patricio Arias*
+*General equilibrium theory, ITAM, autumn 2024, with [Patricio Arias](https://www.linkedin.com/in/patricioariaslpz/)*
 
 We connected economic theory with computer science, starting from Cherchye, Demuynck and De Rock (2011), who test whether consumer choices are rational with a mixed-integer program. We prove that a proposed solution can be verified in polynomial time, which places the problem in the NP class.
 
