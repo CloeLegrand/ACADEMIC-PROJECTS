@@ -7,7 +7,7 @@ Code scripts and econometric routines are available upon request. Some datasets 
 ## Projects
 
 1. **Pairs Trading with Partial Cointegration: Replication of Clegg & Krauss (2018)** (in progress)
-2. **Option Pricer: Binomial and Trinomial Trees** (Python)
+2. [Option Pricer: Binomial and Trinomial Trees](option-pricer) (Python)
 3. **The Decline of Minimum Volatility vs. the Rise of Momentum: Smart Beta & Liquidity Cycles (2019–2025)** (R)
 4. [Testing Price-Flow Feedback Loops: An Empirical Application of 'Ponzi Funds' to NVIDIA & the SMH ETF](Ponzi_Funds.ipynb) (R, notebook in French)
 5. **Article 9 Climate Fund: A Global Equity Portfolio under Climate Constraints** (Python)
