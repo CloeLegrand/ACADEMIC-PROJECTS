@@ -1,4 +1,4 @@
-# Academic Projects – Cloé Legrand
+# Academic Projects
 
 Welcome to my academic projects repository. Here you'll find extracts from projects I worked on during my studies in Economics and Quantitative Finance.
 
